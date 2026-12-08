@@ -115,6 +115,7 @@ python3 .github/scripts/move_sprint_backlog.py --from B18 --to B19
 ## Issue Templates (`.github/ISSUE_TEMPLATE/`)
 
 - `-bug_report.yml` / `i-t-bug-report.yml` / `-feature_request.yml` — Standard PDS templates
+- `-feature_request.yml` and `task.yml` include a **📌 TL;DR** (plain-language summary and "done when"; required on tasks, internal on features) and an optional collapsible **🤖 AI Context** brief, usually AI-generated from a conversation, for a future agent to implement from. TL;DR and Acceptance Criteria take precedence over the AI Context. Large specs go in a committed file (e.g. `docs/specs/<topic>.md`) linked from the issue.
 - `release-theme.yml` — Release planning themes
 - `task.yml` — Internal tasks; auto-applies labels `B18,i&t.skip,task` and adds to projects 6 and 25
 
