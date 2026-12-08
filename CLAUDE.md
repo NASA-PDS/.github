@@ -116,6 +116,7 @@ python3 .github/scripts/move_sprint_backlog.py --from B18 --to B19
 
 - `-bug_report.yml` / `i-t-bug-report.yml` / `-feature_request.yml` — Standard PDS templates
 - `release-theme.yml` — Release planning themes
+- `objective.yml` — Objectives (issue type `Objective`). A root Objective is a **Strategic Objective** (e.g. from a strategic investment); granular Objectives are its sub-issues. Release themes link to objectives by reference and are **never** sub-issues of an Objective, because Work Area is inherited from the root parent.
 - `task.yml` — Internal tasks; auto-applies labels `B18,i&t.skip,task` and adds to projects 6 and 25
 
 ## PR Template
