@@ -23,7 +23,6 @@ body:
       description: >
         Short, stable label for this objective (under ~40 characters), used when grouping and reporting
         on linked themes.
-      placeholder: Vulnerability Management
     validations:
       required: true
 
@@ -59,7 +58,7 @@ body:
     id: work-areas
     attributes:
       label: 🧭 Contributing Work Areas
-      description: Charge accounts expected to contribute themes toward this objective.
+      description: Work areas expected to contribute themes toward this objective.
       multiple: true
       options:
         - Core Data Services
