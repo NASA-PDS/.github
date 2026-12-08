@@ -25,6 +25,14 @@ body:
     validations:
       required: true
   - type: textarea
+    id: tldr
+    attributes:
+      label: 📌 TL;DR
+      description: "Two or three plain-language sentences: what this is, why it matters, and what 'done' looks like. Written for a busy human skimming the ticket."
+      placeholder: "Add X to Y so that Z. Done when ..."
+    validations:
+      required: true
+  - type: textarea
     id: description
     attributes:
       label: 💡 Description
@@ -32,3 +40,57 @@ body:
       placeholder: Tell us what is up
     validations:
       required: true
+  - type: textarea
+    id: ai-context
+    attributes:
+      label: 🤖 AI Context (optional)
+      description: >
+        Optional implementation brief for a future AI coding agent (or engineer), usually generated at the end of a
+        conversation with an AI assistant. Paste the brief inside the collapsible block. Write it so an agent with NO
+        access to that conversation can implement the ticket. If anything here conflicts with the TL;DR or Acceptance
+        Criteria, those take precedence. Public repo: no credentials, account IDs, ARNs, internal hostnames, or
+        vulnerability details. **Large specs** (more than about a page, or context shared by several tickets): commit
+        them to the repo, e.g. `docs/specs/<topic>.md`, and link the file here instead of pasting.
+      value: |
+        <details>
+        <summary>🤖 AI context: expand for implementation brief</summary>
+
+        <!-- AI authors: fill each section from the conversation; delete sections that do not apply.
+             Be self-contained and specific: exact repo paths, names, versions, commands. Do not invent facts;
+             put anything unresolved under Open Questions. -->
+
+        #### Goal
+        <!-- One or two sentences: what the agent must deliver. -->
+
+        #### Background & Decisions
+        <!-- Key context and decisions already made, with the reasoning and alternatives rejected, so the agent does not re-litigate them. -->
+
+        #### Scope
+        - **In:**
+        - **Out (non-goals):**
+
+        #### Where to Work
+        <!-- Repos, files/directories, entry points, functions or classes to change or read first. -->
+
+        #### Constraints & Contracts
+        <!-- Must-not-break interfaces: APIs, schemas, PDS4 IM version, CLI flags, config keys, backward compatibility, performance. -->
+
+        #### Implementation Plan
+        1.
+
+        #### Verification
+        <!-- Commands to run, test data, and expected results; map to each Acceptance Criteria scenario where possible. -->
+
+        #### Edge Cases & Gotchas
+
+        #### Open Questions
+        <!-- Unresolved items the agent must ask a human about rather than assume. -->
+
+        #### References
+        <!-- Related issues/PRs, docs, and any committed spec file, e.g. docs/specs/<topic>.md -->
+
+        _Generated with: <!-- tool / model --> on <!-- YYYY-MM-DD -->_
+
+        </details>
+    validations:
+      required: false
