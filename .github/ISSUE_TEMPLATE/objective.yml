@@ -1,0 +1,88 @@
+name: "[internal] Objective"
+description: "Multi-build outcome that one or more Release Themes deliver toward. Strategic Objectives are root issues; granular Objectives are their sub-issues."
+labels: "i&t.skip,objective"
+type: "Objective"
+projects: ["NASA-PDS/6"]
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > Objectives describe an outcome, not work. Two levels are supported:
+        > - **Strategic Objective**: a root Objective, e.g. one called out in a strategic investment.
+        > - **Objective**: a more granular objective, added as a *sub-issue* of its Strategic Objective.
+        >
+        > Do **not** add Release Themes as sub-issues of an Objective: Work Area is inherited from the
+        > root parent issue, so that would override each theme's charge account. Link themes to the
+        > objective by reference instead (e.g. `NASA-PDS/cloud-ops#12` in the theme description).
+
+  - type: input
+    id: short-name
+    attributes:
+      label: 🏷️ Short Name
+      description: >
+        Short, stable label for this objective (under ~40 characters), used when grouping and reporting
+        on linked themes.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: 🎯 Objective
+      description: One or two sentences stating the outcome we want and why it matters to PDS / the sponsor.
+      placeholder: Establish a continuous, risk-based vulnerability management program so that...
+    validations:
+      required: true
+
+  - type: textarea
+    id: success-measures
+    attributes:
+      label: 📏 Success Measures
+      description: Measurable results that tell us the objective is met (key results). Include targets and how each is measured.
+      value: |
+        - [ ] <measure> — target: <value> — source: <where measured>
+    validations:
+      required: true
+
+  - type: input
+    id: timeframe
+    attributes:
+      label: 🗓️ Target Timeframe
+      description: Builds / increments this objective spans.
+      placeholder: B19–B20
+    validations:
+      required: true
+
+  - type: dropdown
+    id: work-areas
+    attributes:
+      label: 🧭 Contributing Work Areas
+      description: Work areas expected to contribute themes toward this objective.
+      multiple: true
+      options:
+        - Core Data Services
+        - PDS Operations
+        - PDC Cloud Operations
+        - PDC Node Support
+        - PDC Platform Engineering
+        - PDS Cybersecurity
+        - Planetary Data UX
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: 🚧 In / Out of Scope
+      description: Boundaries, including related work tracked elsewhere (link it).
+    validations:
+      required: false
+
+  - type: textarea
+    id: sponsor-alignment
+    attributes:
+      label: 🛰️ Sponsor / Strategic Alignment
+      description: SOW item, HQ priority, or roadmap horizon this objective traces to.
+    validations:
+      required: false
