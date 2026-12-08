@@ -194,7 +194,7 @@ products:
       - cosmo-sign
       - notification-service
       - pds-cds-infra
-      - terra-wrangler
+      - pds-dev-handbook
       - blockinator
 
   nucleus:
