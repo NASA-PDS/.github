@@ -39,7 +39,6 @@ products:
       - git-ping
       - roundup-action
       - ldd-gen-action
-      - pdsen-corral
       - pdsen-maven-parent
 
   doi-service:
@@ -148,7 +147,6 @@ products:
       - portal
       - portal-legacy
       - portal-legacy-docker
-      - nasa-pds.github.io
       - EdWG
 
   web-design:
@@ -274,6 +272,8 @@ products:
       - template-repo-python
       - oias-if
       - pds-dev-handbook
+      - pdsen-corral
+      - nasa-pds.github.io
 
   integration-and-testing:
     description: "Integration and testing infrastructure"
