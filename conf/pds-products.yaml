@@ -255,6 +255,7 @@ products:
     work_area: "PDC Node Support"
     repositories:
       - pdscloud-node-support
+      - pdc-img-infra
 
   system-engineering:
     description: "System-level engineering, requirements, and documentation"
@@ -274,6 +275,7 @@ products:
       - template-repo-nodejs
       - template-repo-python
       - oias-if
+      - pds-dev-handbook
 
   integration-and-testing:
     description: "Integration and testing infrastructure"
@@ -295,6 +297,7 @@ products:
       - llms-and-pds
       - pds-agent-skills
       - litellm-freehealth
+      - model-access-gateway
       - pds3-product-tools
       - mi-label
 
