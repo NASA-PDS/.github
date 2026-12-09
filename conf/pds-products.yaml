@@ -39,7 +39,6 @@ products:
       - git-ping
       - roundup-action
       - ldd-gen-action
-      - pdsen-corral
       - pdsen-maven-parent
 
   doi-service:
@@ -148,7 +147,6 @@ products:
       - portal
       - portal-legacy
       - portal-legacy-docker
-      - nasa-pds.github.io
       - EdWG
 
   web-design:
@@ -193,8 +191,6 @@ products:
       - cloud-tools
       - cosmo-sign
       - notification-service
-      - pds-cds-infra
-      - terra-wrangler
       - blockinator
 
   nucleus:
@@ -276,6 +272,8 @@ products:
       - template-repo-python
       - oias-if
       - pds-dev-handbook
+      - pdsen-corral
+      - nasa-pds.github.io
 
   integration-and-testing:
     description: "Integration and testing infrastructure"
@@ -296,7 +294,6 @@ products:
       - pds-mcp-server
       - llms-and-pds
       - pds-agent-skills
-      - litellm-freehealth
       - model-access-gateway
       - pds3-product-tools
       - mi-label
@@ -346,7 +343,8 @@ products:
   archived_repositories:
     description: "Archive repositories — repos that have been removed from the org"
     ignore: true
-    repositories: []
+    repositories:
+      - pds-cds-infra
 
 # Metadata about forked repositories
 forked_repositories:
