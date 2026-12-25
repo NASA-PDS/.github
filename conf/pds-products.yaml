@@ -187,6 +187,9 @@ products:
       - pdc-cds-infra
       - pdc-tf-modules
       - pdc-tenant-infra
+      - cds-infra-deploy
+      - img-infra-deploy
+      - tenant-infra-deploy-template
       - proxycrypt
       - cloud-tools
       - cosmo-sign
@@ -358,4 +361,3 @@ forked_repositories:
   - merge-branch
   - PDS-Pipelines
   - pds4_tools_prototype
-  - portal-search
